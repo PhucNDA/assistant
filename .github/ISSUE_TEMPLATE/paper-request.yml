@@ -1,0 +1,28 @@
+name: Submit a paper
+description: Ask for a paper to be analysed and added to the bank
+title: "[Paper] "
+labels: ["paper-request"]
+body:
+  - type: markdown
+    attributes:
+      value: Put the paper's title after "[Paper]" in the title box above. Issues are public.
+  - type: input
+    id: link
+    attributes:
+      label: Paper link
+      placeholder: https://arxiv.org/abs/...
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: What do you want to know? Add a code link if there is one.
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options: [normal, high, low]
+      default: 0
+    validations:
+      required: true
