@@ -2,8 +2,9 @@
 """Keep queue.json (first in, first out) in step with the owner's paper-request issues, then commit and push.
 
   opened            add the paper
-  edited, reopened  if the paper is listed in nocode.json (analysed, no code released): queue a code follow-up.
-                    An edit only does this once the issue has a code link; reopening always does.
+  edited, reopened  if the paper is listed in nocode.json (analysed, no code released) and the issue has a code
+                    link: queue a code follow-up. An edit only counts if it changed the link.
+                    Reopening without a code link means a question to discuss: nothing is queued.
                     Otherwise only update the code link of the entry that is already queued.
 
 Issue text is read from the event file and treated as plain data; it never reaches a shell.
@@ -51,7 +52,7 @@ def update(e, action, now):
         if pending:
             if not e['code'] or pending[-1].get('code') == e['code']: return ''
             pending[-1]['code'] = e['code']; done = 'Update code link of request'
-        elif action == 'reopened' or (action == 'edited' and e['code']):
+        elif e['code'] and (action == 'reopened' or e['code'] != mine[-1].get('code', '')):
             q.append({**e, 'kind': 'code', 'opened': now}); done = 'Queue code follow-up for request'
         else: return ''
     elif e['code'] and mine[-1].get('code') != e['code']:
