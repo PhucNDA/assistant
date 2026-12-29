@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 610" font-family="Helvetica, Arial, sans-serif" fill="#17212b" role="img" aria-label="OpenLongTail data flow: stage 1 generates the cross views from the front video and a depth warp; stage 2 generates the rear views from the front video and a ground prior built from the front and cross views"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#51606f"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker></defs><rect x="0" y="0" width="1520" height="610" fill="#fff"/>
+<text x="20" y="26" font-size="13" fill="#3b4754" text-anchor="start">Token shapes measured on the released model with one clip. Green: geometric hints. Orange: generated views, which feed stage 2. Both stages use the same weights.</text>
+<rect x="250" y="48" width="1240" height="150" rx="10" fill="#f8fafc" stroke="#8a97a5" stroke-dasharray="5 4"/>
+<text x="264" y="69" font-size="13" fill="#17212b" text-anchor="start" font-weight="600">Stage 1: cross views</text>
+<rect x="250" y="408" width="1240" height="150" rx="10" fill="#f8fafc" stroke="#8a97a5" stroke-dasharray="5 4"/>
+<text x="390" y="429" font-size="13" fill="#17212b" text-anchor="start" font-weight="600">Stage 2: rear views</text>
+<rect x="20" y="88" width="190" height="80" rx="6" fill="#fff7e6" stroke="#51606f"/>
+<text x="115.0" y="115.5" font-size="14" fill="#17212b" text-anchor="middle" font-weight="600">Front depth</text>
+<text x="115.0" y="132.5" font-size="12" fill="#3b4754" text-anchor="middle">[41, 480, 832]</text>
+<text x="115.0" y="149.5" font-size="12" fill="#3b4754" text-anchor="middle">plus rig K, E</text>
+<rect x="20" y="262" width="190" height="80" rx="6" fill="#fff7e6" stroke="#51606f"/>
+<text x="115.0" y="289.5" font-size="14" fill="#17212b" text-anchor="middle" font-weight="600">Front video</text>
+<text x="115.0" y="306.5" font-size="12" fill="#3b4754" text-anchor="middle">[41, 3, 480, 832]</text>
+<text x="115.0" y="323.5" font-size="12" fill="#3b4754" text-anchor="middle">real, kept fixed</text>
+<rect x="20" y="448" width="190" height="80" rx="6" fill="#fff7e6" stroke="#51606f"/>
+<text x="115.0" y="475.5" font-size="14" fill="#17212b" text-anchor="middle" font-weight="600">Ego poses, rig K, E</text>
+<text x="115.0" y="492.5" font-size="12" fill="#3b4754" text-anchor="middle">[11, 4, 4]</text>
+<text x="115.0" y="509.5" font-size="12" fill="#3b4754" text-anchor="middle">[6, 3, 3], [6, 4, 4]</text>
+<rect x="270" y="88" width="200" height="80" rx="6" fill="#e7f5ec" stroke="#2f7d4f"/>
+<text x="370.0" y="115.5" font-size="14" fill="#17212b" text-anchor="middle" font-weight="600">Depth warp</text>
+<text x="370.0" y="132.5" font-size="12" fill="#3b4754" text-anchor="middle">front pixels moved to</text>
+<text x="370.0" y="149.5" font-size="12" fill="#3b4754" text-anchor="middle">each cross camera</text>
+<rect x="270" y="448" width="200" height="80" rx="6" fill="#e7f5ec" stroke="#2f7d4f"/>
+<text x="370.0" y="475.5" font-size="14" fill="#17212b" text-anchor="middle" font-weight="600">Ground prior</text>
+<text x="370.0" y="492.5" font-size="12" fill="#3b4754" text-anchor="middle">road seen earlier, or</text>
+<text x="370.0" y="509.5" font-size="12" fill="#3b4754" text-anchor="middle">mirrored from ahead</text>
+<rect x="520" y="88" width="180" height="80" rx="6" fill="#e7f5ec" stroke="#2f7d4f"/>
+<text x="610.0" y="115.5" font-size="14" fill="#17212b" text-anchor="middle" font-weight="600">VAE encoder</text>
+<text x="610.0" y="132.5" font-size="12" fill="#3b4754" text-anchor="middle">hint [2, 16, 11, 60, 104]</text>
+<text x="610.0" y="149.5" font-size="12" fill="#3b4754" text-anchor="middle">mask [2, 1, 11, 60, 104]</text>
+<rect x="520" y="448" width="180" height="80" rx="6" fill="#e7f5ec" stroke="#2f7d4f"/>
+<text x="610.0" y="475.5" font-size="14" fill="#17212b" text-anchor="middle" font-weight="600">VAE encoder</text>
+<text x="610.0" y="492.5" font-size="12" fill="#3b4754" text-anchor="middle">hint [3, 16, 11, 60, 104]</text>
+<text x="610.0" y="509.5" font-size="12" fill="#3b4754" text-anchor="middle">mask [3, 1, 11, 60, 104]</text>
+<rect x="520" y="262" width="180" height="80" rx="6" fill="#e6f0fb" stroke="#2f5f93"/>
+<text x="610.0" y="289.5" font-size="14" fill="#17212b" text-anchor="middle" font-weight="600">VAE encoder</text>
+<text x="610.0" y="306.5" font-size="12" fill="#3b4754" text-anchor="middle">front latent</text>
+<text x="610.0" y="323.5" font-size="12" fill="#3b4754" text-anchor="middle">[1, 16, 11, 60, 104]</text>
+<rect x="770" y="80" width="240" height="96" rx="6" fill="#e6f0fb" stroke="#2f5f93"/>
+<text x="890.0" y="107.0" font-size="14" fill="#17212b" text-anchor="middle" font-weight="600">SurroundDiT, 3 views</text>
+<text x="890.0" y="124.0" font-size="12" fill="#3b4754" text-anchor="middle">[1, 51480, 1536]</text>
+<text x="890.0" y="141.0" font-size="12" fill="#3b4754" text-anchor="middle">each cross view sees front only</text>
+<text x="890.0" y="158.0" font-size="12" fill="#3b4754" text-anchor="middle">50 steps, 2 passes each</text>
+<rect x="770" y="440" width="240" height="96" rx="6" fill="#e6f0fb" stroke="#2f5f93"/>
+<text x="890.0" y="467.0" font-size="14" fill="#17212b" text-anchor="middle" font-weight="600">SurroundDiT, 4 views</text>
+<text x="890.0" y="484.0" font-size="12" fill="#3b4754" text-anchor="middle">[1, 68640, 1536]</text>
+<text x="890.0" y="501.0" font-size="12" fill="#3b4754" text-anchor="middle">all views see each other</text>
+<text x="890.0" y="518.0" font-size="12" fill="#3b4754" text-anchor="middle">50 steps, 2 passes each</text>
+<rect x="770" y="262" width="240" height="80" rx="6" fill="#f1f3f6" stroke="#51606f"/>
+<text x="890.0" y="289.5" font-size="14" fill="#17212b" text-anchor="middle" font-weight="600">Caption and embeddings</text>
+<text x="890.0" y="306.5" font-size="12" fill="#3b4754" text-anchor="middle">text [1, 512, 4096]</text>
+<text x="890.0" y="323.5" font-size="12" fill="#3b4754" text-anchor="middle">rays, camera, role, motion</text>
+<rect x="1060" y="88" width="170" height="80" rx="6" fill="#e6f0fb" stroke="#2f5f93"/>
+<text x="1145.0" y="124.0" font-size="14" fill="#17212b" text-anchor="middle" font-weight="600">VAE decoder</text>
+<text x="1145.0" y="141.0" font-size="12" fill="#3b4754" text-anchor="middle">from [2, 16, 11, 60, 104]</text>
+<rect x="1060" y="448" width="170" height="80" rx="6" fill="#e6f0fb" stroke="#2f5f93"/>
+<text x="1145.0" y="484.0" font-size="14" fill="#17212b" text-anchor="middle" font-weight="600">VAE decoder</text>
+<text x="1145.0" y="501.0" font-size="12" fill="#3b4754" text-anchor="middle">from [3, 16, 11, 60, 104]</text>
+<rect x="1280" y="88" width="190" height="80" rx="6" fill="#ffedd5" stroke="#c2410c"/>
+<text x="1375.0" y="115.5" font-size="14" fill="#17212b" text-anchor="middle" font-weight="600">Cross-left, cross-right</text>
+<text x="1375.0" y="132.5" font-size="12" fill="#3b4754" text-anchor="middle">2 videos, 41 frames</text>
+<text x="1375.0" y="149.5" font-size="12" fill="#3b4754" text-anchor="middle">480 x 832</text>
+<rect x="1280" y="448" width="190" height="80" rx="6" fill="#ffedd5" stroke="#c2410c"/>
+<text x="1375.0" y="475.5" font-size="14" fill="#17212b" text-anchor="middle" font-weight="600">Rear-left, -tele, -right</text>
+<text x="1375.0" y="492.5" font-size="12" fill="#3b4754" text-anchor="middle">3 videos, 41 frames</text>
+<text x="1375.0" y="509.5" font-size="12" fill="#3b4754" text-anchor="middle">480 x 832</text>
+<path d="M210 128H270" fill="none" stroke="#51606f" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M470 128H520" fill="none" stroke="#51606f" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M700 128H770" fill="none" stroke="#51606f" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M1010 128H1060" fill="none" stroke="#51606f" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M1230 128H1280" fill="none" stroke="#51606f" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M210 488H270" fill="none" stroke="#51606f" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M470 488H520" fill="none" stroke="#51606f" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M700 488H770" fill="none" stroke="#51606f" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M1010 488H1060" fill="none" stroke="#51606f" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M1230 488H1280" fill="none" stroke="#51606f" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M210 302H520" fill="none" stroke="#51606f" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M370 302V168" fill="none" stroke="#51606f" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M370 302V448" fill="none" stroke="#51606f" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M700 302H735V152H770" fill="none" stroke="#51606f" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M700 302H735V464H770" fill="none" stroke="#51606f" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M890 262V176" fill="none" stroke="#51606f" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M890 342V440" fill="none" stroke="#51606f" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M1470 128H1505V590H370V528" fill="none" stroke="#c2410c" stroke-width="1.8" marker-end="url(#b)"/>
+<text x="1120" y="582" font-size="12" fill="#c2410c" text-anchor="middle">generated cross views</text>
+</svg>
