@@ -14,5 +14,13 @@
   "notes": "",
   "priority": "normal",
   "opened": "2026-12-29T01:52:43Z"
+ },
+ {
+  "issue": 3,
+  "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
+  "link": "https://arxiv.org/abs/2612.02599",
+  "notes": "",
+  "priority": "normal",
+  "opened": "2026-12-29T01:53:58Z"
  }
 ]
