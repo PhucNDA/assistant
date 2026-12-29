@@ -13,11 +13,19 @@ body:
       placeholder: https://arxiv.org/abs/...
     validations:
       required: true
+  - type: input
+    id: code
+    attributes:
+      label: Code link
+      description: Optional. If empty, the arXiv page, project page and GitHub are checked for released code.
+      placeholder: https://github.com/...
+    validations:
+      required: false
   - type: textarea
     id: notes
     attributes:
       label: Notes
-      description: What do you want to know? Add a code link if there is one.
+      description: What do you want to know?
   - type: dropdown
     id: priority
     attributes:

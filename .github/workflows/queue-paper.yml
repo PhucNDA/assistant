@@ -1,13 +1,13 @@
 name: Queue a paper
 on:
   issues:
-    types: [opened]
+    types: [opened, edited, reopened]
 permissions:
   contents: write
 jobs:
   queue:
-    # Only the owner's requests are queued. enqueue.py checks both conditions again.
-    if: github.event.issue.user.login == 'PhucNDA' && contains(github.event.issue.labels.*.name, 'paper-request')
+    # Only the owner's requests are queued. enqueue.py checks these conditions again.
+    if: github.event.issue.user.login == 'PhucNDA' && github.event.sender.login == 'PhucNDA' && contains(github.event.issue.labels.*.name, 'paper-request')
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
