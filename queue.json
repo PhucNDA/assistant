@@ -22,5 +22,15 @@
   "notes": "",
   "priority": "normal",
   "opened": "2026-12-29T01:53:58Z"
+ },
+ {
+  "issue": 4,
+  "kind": "paper",
+  "title": "Lord of the Rigs: One Tokenizer to Drive Them All",
+  "link": "https://arxiv.org/abs/2612.09726",
+  "code": "https://github.com/valeoai/lord",
+  "notes": "This paper is very important, parse this paper carefully",
+  "priority": "normal",
+  "opened": "2026-12-29T02:17:03Z"
  }
 ]
