@@ -42,5 +42,15 @@
   "notes": "This paper is very important for our driving datapipeline",
   "priority": "normal",
   "opened": "2026-12-29T02:22:43Z"
+ },
+ {
+  "issue": 6,
+  "kind": "paper",
+  "title": "ReCamDriving: LiDAR-Free Camera-Controlled Video Synthesis for Novel Trajectories",
+  "link": "https://arxiv.org/abs/2512.03621",
+  "code": "https://github.com/Iron-LYK/ReCamDriving",
+  "notes": "",
+  "priority": "normal",
+  "opened": "2026-12-29T02:26:05Z"
  }
 ]
