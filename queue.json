@@ -6,5 +6,13 @@
   "notes": "",
   "priority": "normal",
   "opened": "2026-12-29T01:51:12Z"
+ },
+ {
+  "issue": 2,
+  "title": "DiffusionHarmonizer: Bridging Neural Reconstruction and Photorealistic Simulation with Online Diffusion Enhancer",
+  "link": "https://arxiv.org/abs/2602.24096",
+  "notes": "",
+  "priority": "normal",
+  "opened": "2026-12-29T01:52:43Z"
  }
 ]
