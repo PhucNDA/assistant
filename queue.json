@@ -1,1 +1,10 @@
-[]
+[
+ {
+  "issue": 1,
+  "title": "DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes",
+  "link": "https://arxiv.org/abs/2611.40556",
+  "notes": "",
+  "priority": "normal",
+  "opened": "2026-12-29T01:51:12Z"
+ }
+]
