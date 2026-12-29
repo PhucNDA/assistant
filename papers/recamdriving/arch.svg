@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 640" font-family="Helvetica, Arial, sans-serif" fill="#17212b" role="img" aria-label="ReCamDriving data flow: source video and offset feed self-attention; the 3DGS render enters through its own attention and a cross-attention"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#51606f"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f7d4f"/></marker></defs><rect x="0" y="0" width="1500" height="640" fill="#fff"/>
+<text x="20" y="28" font-size="13" fill="#3b4754" text-anchor="start">Shapes measured on the released model, batch size 1. Orange: offset path. Green: 3DGS render path. The offset does not pass through the render.</text>
+<rect x="700" y="60" width="500" height="480" rx="10" fill="#f8fafc" stroke="#8a97a5" stroke-dasharray="5 4"/>
+<text x="950" y="84" font-size="13" fill="#17212b" text-anchor="middle" font-weight="600">Transformer block, repeated 30 times</text>
+<rect x="20" y="70" width="180" height="64" rx="6" fill="#fff7e6" stroke="#51606f"/>
+<text x="110.0" y="98.5" font-size="14" fill="#17212b" text-anchor="middle" font-weight="600">Noise</text>
+<text x="110.0" y="115.5" font-size="12" fill="#3b4754" text-anchor="middle">[1, 16, 31, 60, 104]</text>
+<rect x="20" y="170" width="180" height="64" rx="6" fill="#fff7e6" stroke="#51606f"/>
+<text x="110.0" y="198.5" font-size="14" fill="#17212b" text-anchor="middle" font-weight="600">Source video</text>
+<text x="110.0" y="215.5" font-size="12" fill="#3b4754" text-anchor="middle">[1, 3, 121, 480, 832]</text>
+<rect x="20" y="310" width="180" height="64" rx="6" fill="#ffedd5" stroke="#c2410c"/>
+<text x="110.0" y="338.5" font-size="14" fill="#17212b" text-anchor="middle" font-weight="600">Offset d (metres)</text>
+<text x="110.0" y="355.5" font-size="12" fill="#3b4754" text-anchor="middle">one number, + is right</text>
+<rect x="20" y="450" width="180" height="64" rx="6" fill="#fff7e6" stroke="#51606f"/>
+<text x="110.0" y="478.5" font-size="14" fill="#17212b" text-anchor="middle" font-weight="600">3DGS render</text>
+<text x="110.0" y="495.5" font-size="12" fill="#3b4754" text-anchor="middle">[1, 3, 121, 480, 832]</text>
+<rect x="250" y="170" width="170" height="64" rx="6" fill="#e6f0fb" stroke="#2f5f93"/>
+<text x="335.0" y="198.5" font-size="14" fill="#17212b" text-anchor="middle" font-weight="600">Wan VAE encoder</text>
+<text x="335.0" y="215.5" font-size="12" fill="#3b4754" text-anchor="middle">[1, 16, 31, 60, 104]</text>
+<rect x="250" y="310" width="170" height="64" rx="6" fill="#ffedd5" stroke="#c2410c"/>
+<text x="335.0" y="338.5" font-size="14" fill="#17212b" text-anchor="middle" font-weight="600">Camera poses</text>
+<text x="335.0" y="355.5" font-size="12" fill="#3b4754" text-anchor="middle">[1, 62, 12]</text>
+<rect x="250" y="450" width="170" height="64" rx="6" fill="#e7f5ec" stroke="#2f7d4f"/>
+<text x="335.0" y="478.5" font-size="14" fill="#17212b" text-anchor="middle" font-weight="600">Wan VAE encoder</text>
+<text x="335.0" y="495.5" font-size="12" fill="#3b4754" text-anchor="middle">[1, 16, 31, 60, 104]</text>
+<rect x="470" y="112" width="180" height="80" rx="6" fill="#e6f0fb" stroke="#2f5f93"/>
+<text x="560.0" y="140.0" font-size="14" fill="#17212b" text-anchor="middle" font-weight="600">Join, patch embed</text>
+<text x="560.0" y="157.0" font-size="12" fill="#3b4754" text-anchor="middle">[1, 16, 62, 60, 104]</text>
+<text x="560.0" y="174.0" font-size="12" fill="#3b4754" text-anchor="middle">to [1, 96720, 1536]</text>
+<rect x="470" y="450" width="180" height="64" rx="6" fill="#e7f5ec" stroke="#2f7d4f"/>
+<text x="560.0" y="478.5" font-size="14" fill="#17212b" text-anchor="middle" font-weight="600">Patch embed</text>
+<text x="560.0" y="495.5" font-size="12" fill="#3b4754" text-anchor="middle">[1, 48360, 1536]</text>
+<rect x="730" y="112" width="190" height="80" rx="6" fill="#e6f0fb" stroke="#2f5f93"/>
+<text x="825.0" y="140.0" font-size="14" fill="#17212b" text-anchor="middle" font-weight="600">Self-attention</text>
+<text x="825.0" y="157.0" font-size="12" fill="#3b4754" text-anchor="middle">target + source tokens</text>
+<text x="825.0" y="174.0" font-size="12" fill="#3b4754" text-anchor="middle">[1, 96720, 1536]</text>
+<rect x="730" y="442" width="190" height="80" rx="6" fill="#e7f5ec" stroke="#2f7d4f"/>
+<text x="825.0" y="470.0" font-size="14" fill="#17212b" text-anchor="middle" font-weight="600">Rendering attention</text>
+<text x="825.0" y="487.0" font-size="12" fill="#3b4754" text-anchor="middle">render tokens only</text>
+<text x="825.0" y="504.0" font-size="12" fill="#3b4754" text-anchor="middle">[1, 48360, 1536]</text>
+<rect x="990" y="280" width="180" height="80" rx="6" fill="#e7f5ec" stroke="#2f7d4f"/>
+<text x="1080.0" y="308.0" font-size="14" fill="#17212b" text-anchor="middle" font-weight="600">Cross-attention</text>
+<text x="1080.0" y="325.0" font-size="12" fill="#3b4754" text-anchor="middle">target asks,</text>
+<text x="1080.0" y="342.0" font-size="12" fill="#3b4754" text-anchor="middle">render answers</text>
+<rect x="990" y="112" width="180" height="80" rx="6" fill="#e6f0fb" stroke="#2f5f93"/>
+<text x="1080.0" y="140.0" font-size="14" fill="#17212b" text-anchor="middle" font-weight="600">Feed-forward</text>
+<text x="1080.0" y="157.0" font-size="12" fill="#3b4754" text-anchor="middle">target + source tokens</text>
+<text x="1080.0" y="174.0" font-size="12" fill="#3b4754" text-anchor="middle">[1, 96720, 1536]</text>
+<rect x="1270" y="112" width="200" height="80" rx="6" fill="#e6f0fb" stroke="#2f5f93"/>
+<text x="1370.0" y="140.0" font-size="14" fill="#17212b" text-anchor="middle" font-weight="600">Output head</text>
+<text x="1370.0" y="157.0" font-size="12" fill="#3b4754" text-anchor="middle">keep the 31 target frames</text>
+<text x="1370.0" y="174.0" font-size="12" fill="#3b4754" text-anchor="middle">[1, 16, 31, 60, 104]</text>
+<rect x="1270" y="240" width="200" height="64" rx="6" fill="#e6f0fb" stroke="#2f5f93"/>
+<text x="1370.0" y="268.5" font-size="14" fill="#17212b" text-anchor="middle" font-weight="600">Euler step</text>
+<text x="1370.0" y="285.5" font-size="12" fill="#3b4754" text-anchor="middle">50 by default</text>
+<rect x="1270" y="352" width="200" height="64" rx="6" fill="#e6f0fb" stroke="#2f5f93"/>
+<text x="1370.0" y="380.5" font-size="14" fill="#17212b" text-anchor="middle" font-weight="600">Wan VAE decoder</text>
+<text x="1370.0" y="397.5" font-size="12" fill="#3b4754" text-anchor="middle">after the last step</text>
+<rect x="1270" y="464" width="200" height="64" rx="6" fill="#f3f4f6" stroke="#51606f"/>
+<text x="1370.0" y="492.5" font-size="14" fill="#17212b" text-anchor="middle" font-weight="600">Output video</text>
+<text x="1370.0" y="509.5" font-size="12" fill="#3b4754" text-anchor="middle">[1, 3, 121, 480, 832]</text>
+<path d="M200 102 L445 102 L445 135 L468 135" fill="none" stroke="#51606f" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M200 202 L248 202" fill="none" stroke="#51606f" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M420 202 L445 202 L445 170 L468 170" fill="none" stroke="#51606f" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M200 342 L248 342" fill="none" stroke="#c2410c" stroke-width="1.6" marker-end="url(#b)"/>
+<path d="M420 342 L825 342 L825 194" fill="none" stroke="#c2410c" stroke-width="1.6" marker-end="url(#b)"/>
+<path d="M825 342 L825 440" fill="none" stroke="#c2410c" stroke-width="1.6" marker-end="url(#b)"/>
+<text x="560" y="334" font-size="12" fill="#9a3412" text-anchor="middle">added to all tokens, in every block</text>
+<path d="M200 482 L248 482" fill="none" stroke="#51606f" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M420 482 L468 482" fill="none" stroke="#2f7d4f" stroke-width="1.6" marker-end="url(#g)"/>
+<path d="M650 482 L728 482" fill="none" stroke="#2f7d4f" stroke-width="1.6" marker-end="url(#g)"/>
+<path d="M650 152 L728 152" fill="none" stroke="#51606f" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M920 482 L1080 482 L1080 362" fill="none" stroke="#2f7d4f" stroke-width="1.6" marker-end="url(#g)"/>
+<path d="M920 140 L988 140" fill="none" stroke="#51606f" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="954" y="130" font-size="12" fill="#3b4754" text-anchor="middle">source</text>
+<path d="M900 192 L900 320 L988 320" fill="none" stroke="#51606f" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="910" y="250" font-size="12" fill="#3b4754" text-anchor="start">target</text>
+<path d="M1080 280 L1080 194" fill="none" stroke="#51606f" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M1170 152 L1268 152" fill="none" stroke="#51606f" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M1370 192 L1370 238" fill="none" stroke="#51606f" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M1370 304 L1370 350" fill="none" stroke="#51606f" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M1370 416 L1370 462" fill="none" stroke="#51606f" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M1470 272 L1486 272 L1486 48 L560 48 L560 110" fill="none" stroke="#51606f" stroke-width="1.6" marker-end="url(#a)" stroke-dasharray="6 4"/>
+<text x="1235" y="42" font-size="12" fill="#3b4754" text-anchor="middle">next step: updated target latent</text>
+<text x="20" y="574" font-size="13" fill="#3b4754" text-anchor="start">Each block also adds a learned frame index to matching target, source and render frames. Diffusion time adjusts self-attention, rendering attention and feed-forward.</text>
+<text x="20" y="598" font-size="13" fill="#3b4754" text-anchor="start">The render tokens enter every block afresh. Text input is removed.</text>
+<text x="20" y="622" font-size="13" fill="#9a3412" text-anchor="start" font-weight="600">Measured on the repo examples: the output follows source and offset; changing the render has little effect.</text></svg>
