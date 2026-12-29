@@ -32,5 +32,15 @@
   "notes": "This paper is very important, parse this paper carefully",
   "priority": "normal",
   "opened": "2026-12-29T02:17:03Z"
+ },
+ {
+  "issue": 5,
+  "kind": "paper",
+  "title": "OpenLongTail: Generative Scaling of Long-Tail Driving Data",
+  "link": "https://arxiv.org/abs/2607.09655",
+  "code": "https://github.com/phai-lab/OpenLongTail",
+  "notes": "This paper is very important for our driving datapipeline",
+  "priority": "normal",
+  "opened": "2026-12-29T02:22:43Z"
  }
 ]
