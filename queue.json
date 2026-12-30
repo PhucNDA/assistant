@@ -414,6 +414,16 @@
   "opened": "2026-12-30T11:38:05Z"
  },
  {
+  "issue": 43,
+  "kind": "paper",
+  "title": "V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning",
+  "link": "https://arxiv.org/abs/2603.14482",
+  "code": "https://github.com/facebookresearch/vjepa2",
+  "notes": "Are frozen dense video features useful for both camera motion and 3D perception in driving?",
+  "priority": "normal",
+  "opened": "2026-12-30T11:38:06Z"
+ },
+ {
   "issue": 44,
   "kind": "paper",
   "title": "Practical Auto-Calibration for Spatial Scene-Understanding from Crowdsourced Dashcamera Videos",
