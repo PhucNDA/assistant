@@ -454,6 +454,16 @@
   "opened": "2026-12-30T11:38:10Z"
  },
  {
+  "issue": 48,
+  "kind": "paper",
+  "title": "DINO-VO: Learning Where to Focus for Enhanced State Estimation",
+  "link": "https://arxiv.org/abs/2604.04055",
+  "code": "",
+  "notes": "Does learned patch selection with depth priors improve driving odometry over DPVO without scale alignment? No code link found.",
+  "priority": "normal",
+  "opened": "2026-12-30T11:38:11Z"
+ },
+ {
   "issue": 49,
   "kind": "paper",
   "title": "Deep Patch Visual Odometry",
