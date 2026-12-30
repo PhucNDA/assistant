@@ -482,5 +482,15 @@
   "notes": "How does streaming memory affect ego-motion accuracy and metric scale, and does it work with one front camera? No code link found.",
   "priority": "normal",
   "opened": "2026-12-30T11:38:14Z"
+ },
+ {
+  "issue": 52,
+  "kind": "paper",
+  "title": "SCALE: Correcting Scale Drift with Contamination-Agnostic Loop Closure in Geometric Foundation-Model SLAM",
+  "link": "https://arxiv.org/abs/2612.14392",
+  "code": "",
+  "notes": "How is scale drift corrected from loop candidates, and what happens on highway drives without loops? Project page: https://cjchoe-kr.github.io/SCALE",
+  "priority": "normal",
+  "opened": "2026-12-30T11:38:16Z"
  }
 ]
