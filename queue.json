@@ -344,6 +344,16 @@
   "opened": "2026-12-30T11:37:58Z"
  },
  {
+  "issue": 36,
+  "kind": "paper",
+  "title": "IntriAdapt: Generalizable Intrinsic-Guided Test-Time Adaptation for Metric Geometry Estimation",
+  "link": "https://arxiv.org/abs/2610.24607",
+  "code": "https://github.com/Chjx395/IntriAdapt",
+  "notes": "What does test-time adaptation to known intrinsics change in metric scale, and does it need the true focal length?",
+  "priority": "normal",
+  "opened": "2026-12-30T11:37:59Z"
+ },
+ {
   "issue": 37,
   "kind": "paper",
   "title": "Towards Intrinsic-Aware Monocular 3D Object Detection",
