@@ -294,6 +294,16 @@
   "opened": "2026-12-30T11:37:54Z"
  },
  {
+  "issue": 33,
+  "kind": "paper",
+  "title": "Zoom In, Scale Out: Metric Depth Models Mistake Digital Zoom for Moving Closer",
+  "link": "https://arxiv.org/abs/2611.17903",
+  "code": "",
+  "notes": "Which metric depth models scale correctly when an image is digitally zoomed, and does giving the true focal length help or hurt? No code link found.",
+  "priority": "normal",
+  "opened": "2026-12-30T11:37:56Z"
+ },
+ {
   "issue": 34,
   "kind": "paper",
   "title": "Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth",
