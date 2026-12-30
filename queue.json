@@ -394,6 +394,16 @@
   "opened": "2026-12-30T11:38:07Z"
  },
  {
+  "issue": 45,
+  "kind": "paper",
+  "title": "Camera Height Doesn't Change: Unsupervised Training for Metric Monocular Road-Scene Depth Estimation",
+  "link": "https://arxiv.org/abs/2312.04530",
+  "code": "",
+  "notes": "How well does constant camera height plus object size fix metric scale without labels, and does it work on unseen cameras?",
+  "priority": "normal",
+  "opened": "2026-12-30T11:38:08Z"
+ },
+ {
   "issue": 46,
   "kind": "paper",
   "title": "Joint Global Camera Calibration and Gravity Refinement from Learned Priors",
