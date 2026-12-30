@@ -294,6 +294,16 @@
   "opened": "2026-12-30T11:37:54Z"
  },
  {
+  "issue": 32,
+  "kind": "paper",
+  "title": "Depth Anything 3: Recovering the Visual Space from Any Views",
+  "link": "https://arxiv.org/abs/2511.10647",
+  "code": "https://github.com/ByteDance-Seed/Depth-Anything-3",
+  "notes": "For the metric depth model: which driving datasets and splits are in training, and how does scale behave on unseen cameras with known and predicted focal length?",
+  "priority": "normal",
+  "opened": "2026-12-30T11:37:55Z"
+ },
+ {
   "issue": 33,
   "kind": "paper",
   "title": "Zoom In, Scale Out: Metric Depth Models Mistake Digital Zoom for Moving Closer",
