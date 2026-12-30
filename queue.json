@@ -152,5 +152,15 @@
   "notes": "How are pseudo-labels selected, how are intrinsics estimated, and how much does each part add on unseen driving datasets?",
   "priority": "normal",
   "opened": "2026-12-30T07:36:47Z"
+ },
+ {
+  "issue": 20,
+  "kind": "paper",
+  "title": "AMB3R-SLAM: Kilometer-scale SLAM with Hierarchical Backend",
+  "link": "https://arxiv.org/abs/2609.19518",
+  "code": "https://github.com/HengyiWang/amb3r-slam",
+  "notes": "How is robust metric scale recovered per submap, and would it work with predicted instead of measured depth?",
+  "priority": "normal",
+  "opened": "2026-12-30T07:36:48Z"
  }
 ]
