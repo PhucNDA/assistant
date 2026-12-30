@@ -352,5 +352,15 @@
   "notes": "How accurate is focal length recovered from turning segments of dashcam video, and what happens with few or no turns?",
   "priority": "normal",
   "opened": "2026-12-30T11:38:07Z"
+ },
+ {
+  "issue": 47,
+  "kind": "paper",
+  "title": "VGGT-µ: Lightweight Relative Pose Regression at Scale",
+  "link": "https://arxiv.org/abs/2611.36151",
+  "code": "https://github.com/davnords/vggt-mu",
+  "notes": "How accurate and well calibrated is predicted relative-pose uncertainty, and does it improve pose averaging?",
+  "priority": "normal",
+  "opened": "2026-12-30T11:38:10Z"
  }
 ]
