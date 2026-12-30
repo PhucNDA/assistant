@@ -264,6 +264,16 @@
   "opened": "2026-12-30T11:37:49Z"
  },
  {
+  "issue": 30,
+  "kind": "paper",
+  "title": "Xtream: An Explicit Metric State for Large-Scale Streaming Reconstruction",
+  "link": "https://arxiv.org/abs/2611.31757",
+  "code": "https://github.com/ErnestoLozano/Xtream",
+  "notes": "How is metric scale carried through a long drive, and how large is the unaligned scale error?",
+  "priority": "normal",
+  "opened": "2026-12-30T11:37:53Z"
+ },
+ {
   "issue": 31,
   "kind": "paper",
   "title": "AnyCam: Learning to Recover Camera Poses and Intrinsics from Casual Videos",
