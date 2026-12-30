@@ -262,5 +262,15 @@
   "notes": "How much does metric depth inside bundle adjustment help on driving video, and was the depth model tuned on the test domain? A repository exists (https://github.com/Junda24/RoMeO) but held no code when checked.",
   "priority": "normal",
   "opened": "2026-12-30T11:37:49Z"
+ },
+ {
+  "issue": 31,
+  "kind": "paper",
+  "title": "AnyCam: Learning to Recover Camera Poses and Intrinsics from Casual Videos",
+  "link": "https://arxiv.org/abs/2503.23282",
+  "code": "https://github.com/Brummi/anycam",
+  "notes": "How reliable is choosing among focal length candidates on driving video, and how much does weighting by rotation help?",
+  "priority": "normal",
+  "opened": "2026-12-30T11:37:54Z"
  }
 ]
