@@ -214,6 +214,16 @@
   "opened": "2026-12-30T07:36:50Z"
  },
  {
+  "issue": 23,
+  "kind": "paper",
+  "title": "Dash3R: Learning and Evaluating In-the-wild Dashcam Odometry",
+  "link": "https://arxiv.org/abs/2612.18840",
+  "code": "",
+  "notes": "For monocular dashcam odometry: which part of the recipe matters most (initialization, synthetic data, unlabelled video, augmentation)? How accurate is metric scale on cameras not seen in training, and what can a label-free reprojection score not detect? No code link found in the paper; please check for a release of the model and benchmark.",
+  "priority": "normal",
+  "opened": "2026-12-30T11:36:27Z"
+ },
+ {
   "issue": 24,
   "kind": "paper",
   "title": "Rig3R: Rig-Aware Conditioning and Discovery for 3D Reconstruction",
