@@ -64,6 +64,16 @@
   "opened": "2026-12-30T07:36:34Z"
  },
  {
+  "issue": 8,
+  "kind": "paper",
+  "title": "Monocular Visual Odometry without Calibration or Test-time Optimization",
+  "link": "https://arxiv.org/abs/2510.03348",
+  "code": "https://github.com/VladimirYugay/CalfVO",
+  "notes": "For monocular driving VO: which parts matter most (multi-frame window, random frame stride, learned uncertainty, overlapping-window averaging)? Which results are truly zero-shot, given that it trains on KITTI?",
+  "priority": "normal",
+  "opened": "2026-12-30T07:36:35Z"
+ },
+ {
   "issue": 11,
   "kind": "paper",
   "title": "Relative Pose Estimation through Affine Corrections of Monocular Depth Priors",
