@@ -104,6 +104,16 @@
   "opened": "2026-12-30T07:36:40Z"
  },
  {
+  "issue": 14,
+  "kind": "paper",
+  "title": "MegaSaM: Accurate, Fast, and Robust Structure and Motion from Casual Dynamic Videos",
+  "link": "https://arxiv.org/abs/2412.04463",
+  "code": "https://github.com/mega-sam/mega-sam",
+  "notes": "For monocular driving VO: how focal length is optimised in bundle adjustment, when it is switched off because it is unobservable, and whether the result is metric.",
+  "priority": "normal",
+  "opened": "2026-12-30T07:36:41Z"
+ },
+ {
   "issue": 16,
   "kind": "paper",
   "title": "MapAnything: Universal Feed-Forward Metric 3D Reconstruction",
