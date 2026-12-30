@@ -402,5 +402,15 @@
   "notes": "Does separating car motion from camera layout help with a single front camera, and is translation scored in metres? Project page: https://slamcabbage.github.io/TRIG/",
   "priority": "normal",
   "opened": "2026-12-30T11:38:13Z"
+ },
+ {
+  "issue": 51,
+  "kind": "paper",
+  "title": "Drive3R: Block-wise Streaming Geometric Foundation Models for Autonomous Driving",
+  "link": "https://arxiv.org/abs/2610.15112",
+  "code": "",
+  "notes": "How does streaming memory affect ego-motion accuracy and metric scale, and does it work with one front camera? No code link found.",
+  "priority": "normal",
+  "opened": "2026-12-30T11:38:14Z"
  }
 ]
