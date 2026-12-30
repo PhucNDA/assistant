@@ -372,5 +372,15 @@
   "notes": "How accurate and well calibrated is predicted relative-pose uncertainty, and does it improve pose averaging?",
   "priority": "normal",
   "opened": "2026-12-30T11:38:10Z"
+ },
+ {
+  "issue": 50,
+  "kind": "paper",
+  "title": "TRIG: Trajectory-Rig Decoupled Metric Geometry Learning",
+  "link": "https://arxiv.org/abs/2607.05801",
+  "code": "",
+  "notes": "Does separating car motion from camera layout help with a single front camera, and is translation scored in metres? Project page: https://slamcabbage.github.io/TRIG/",
+  "priority": "normal",
+  "opened": "2026-12-30T11:38:13Z"
  }
 ]
