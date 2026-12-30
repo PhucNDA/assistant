@@ -74,6 +74,16 @@
   "opened": "2026-12-30T07:36:35Z"
  },
  {
+  "issue": 10,
+  "kind": "paper",
+  "title": "RePoseD: Efficient Relative Pose Estimation With Known Depth Information",
+  "link": "https://arxiv.org/abs/2501.07742",
+  "code": "https://github.com/kocurvik/mdrp",
+  "notes": "For two-frame metric pose: does the shared-focal solver stay reliable under near-pure forward motion? Is translation metric or tied to the depth map scale? Solvers are also merged in PoseLib.",
+  "priority": "normal",
+  "opened": "2026-12-30T07:36:37Z"
+ },
+ {
   "issue": 11,
   "kind": "paper",
   "title": "Relative Pose Estimation through Affine Corrections of Monocular Depth Priors",
