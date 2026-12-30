@@ -172,5 +172,15 @@
   "notes": "How is robust metric scale recovered per submap, and would it work with predicted instead of measured depth?",
   "priority": "normal",
   "opened": "2026-12-30T07:36:48Z"
+ },
+ {
+  "issue": 21,
+  "kind": "paper",
+  "title": "Scal3R: Learning Efficient Multi-Relative Pose Query for Scalable Online 3D Reconstruction",
+  "link": "https://arxiv.org/abs/2609.04201",
+  "code": "https://github.com/NVlabs/scal3r",
+  "notes": "How are pose-graph edges weighted, and how much do loop closure and multiple relative poses help on driving sequences?",
+  "priority": "normal",
+  "opened": "2026-12-30T07:36:49Z"
  }
 ]
