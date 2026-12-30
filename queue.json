@@ -142,5 +142,15 @@
   "notes": "Is ego pose metric without calibration input, does it work with one front camera, and which driving datasets and splits were used for training?",
   "priority": "normal",
   "opened": "2026-12-30T07:36:44Z"
+ },
+ {
+  "issue": 19,
+  "kind": "paper",
+  "title": "ZeroVO: Visual Odometry with Minimal Assumptions",
+  "link": "https://arxiv.org/abs/2506.08005",
+  "code": "https://github.com/h2xlab/ZeroVO",
+  "notes": "How are pseudo-labels selected, how are intrinsics estimated, and how much does each part add on unseen driving datasets?",
+  "priority": "normal",
+  "opened": "2026-12-30T07:36:47Z"
  }
 ]
