@@ -364,6 +364,16 @@
   "opened": "2026-12-30T11:38:01Z"
  },
  {
+  "issue": 39,
+  "kind": "paper",
+  "title": "AnyVIO: Feed-Forward Streaming Visual-Inertial Odometry Across Platforms",
+  "link": "https://arxiv.org/abs/2611.26625",
+  "code": "",
+  "notes": "For the camera-only variant: how accurate is translation on driving datasets not used in training, and how well does metric scale transfer? No code link found.",
+  "priority": "normal",
+  "opened": "2026-12-30T11:38:02Z"
+ },
+ {
   "issue": 40,
   "kind": "paper",
   "title": "MVOFormer: Flow-Semantic Transformer for Robust Monocular Visual Odometry",
