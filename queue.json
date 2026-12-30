@@ -334,6 +334,16 @@
   "opened": "2026-12-30T11:37:58Z"
  },
  {
+  "issue": 38,
+  "kind": "paper",
+  "title": "AdaVGGT: Self-Supervised Test-Time Adaptation of VGGT",
+  "link": "https://arxiv.org/abs/2612.03732",
+  "code": "https://github.com/shaoyaoqw/AdaVGGT",
+  "notes": "Can self-supervised test-time adaptation improve driving pose without true intrinsics, and where does metric scale come from?",
+  "priority": "normal",
+  "opened": "2026-12-30T11:38:01Z"
+ },
+ {
   "issue": 40,
   "kind": "paper",
   "title": "MVOFormer: Flow-Semantic Transformer for Robust Monocular Visual Odometry",
