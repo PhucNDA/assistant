@@ -62,5 +62,15 @@
   "notes": "For monocular driving VO: how is one shared focal length estimated per video, how is a bad estimate detected without ground truth, and how does metric depth enter bundle adjustment? Is the output truly metric without alignment?",
   "priority": "normal",
   "opened": "2026-12-30T07:36:34Z"
+ },
+ {
+  "issue": 11,
+  "kind": "paper",
+  "title": "Relative Pose Estimation through Affine Corrections of Monocular Depth Priors",
+  "link": "https://arxiv.org/abs/2501.05446",
+  "code": "https://github.com/MarkYu98/madpose",
+  "notes": "For two-frame metric pose: how does it compare with PnP + RANSAC and with RePoseD, and how does the shared-focal solver behave under near-pure forward motion?",
+  "priority": "normal",
+  "opened": "2026-12-30T07:36:38Z"
  }
 ]
