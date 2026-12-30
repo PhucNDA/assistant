@@ -72,5 +72,15 @@
   "notes": "For two-frame metric pose: how does it compare with PnP + RANSAC and with RePoseD, and how does the shared-focal solver behave under near-pure forward motion?",
   "priority": "normal",
   "opened": "2026-12-30T07:36:38Z"
+ },
+ {
+  "issue": 13,
+  "kind": "paper",
+  "title": "UFM: A Simple Path towards Unified Dense Correspondence with Flow",
+  "link": "https://arxiv.org/abs/2506.09278",
+  "code": "https://github.com/UniFlowMatch/UFM",
+  "notes": "For fast driving: accuracy on large motion, whether covisibility and uncertainty can weight a pose solver, resolution limits, and license of code and weights.",
+  "priority": "normal",
+  "opened": "2026-12-30T07:36:40Z"
  }
 ]
