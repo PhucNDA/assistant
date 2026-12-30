@@ -242,5 +242,15 @@
   "notes": "How much does latent-action pretraining add over a strong pretrained video encoder with the same labelled data? Why does freezing the backbone transfer better than fine-tuning? Do the features help 3D perception tasks, or only pose? Project page: https://la-pose.github.io (no code link found there; please check for a release).",
   "priority": "normal",
   "opened": "2026-12-30T11:36:29Z"
+ },
+ {
+  "issue": 27,
+  "kind": "paper",
+  "title": "RoMeO: Robust Metric Visual Odometry",
+  "link": "https://arxiv.org/abs/2412.11530",
+  "code": "https://github.com/Junda24/RoMeO",
+  "notes": "How much does metric depth inside bundle adjustment help on driving video, and was the depth model tuned on the test domain? A repository exists (https://github.com/Junda24/RoMeO) but held no code when checked.",
+  "priority": "normal",
+  "opened": "2026-12-30T11:37:49Z"
  }
 ]
