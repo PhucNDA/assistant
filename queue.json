@@ -294,6 +294,16 @@
   "opened": "2026-12-30T11:37:54Z"
  },
  {
+  "issue": 34,
+  "kind": "paper",
+  "title": "Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth",
+  "link": "https://arxiv.org/abs/2611.26603",
+  "code": "https://github.com/apple-aiml-research/ml-depth-pro-2",
+  "notes": "How accurate are metric scale and predicted focal length on driving images, and which driving datasets are in training?",
+  "priority": "normal",
+  "opened": "2026-12-30T11:37:57Z"
+ },
+ {
   "issue": 35,
   "kind": "paper",
   "title": "UniMetric: Universal Metric Scale Recovery for Visual Geometry Foundation Models",
