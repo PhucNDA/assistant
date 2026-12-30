@@ -212,5 +212,15 @@
   "notes": "How accurate is the focal length on driving images, and does averaging over a video help?",
   "priority": "normal",
   "opened": "2026-12-30T07:36:50Z"
+ },
+ {
+  "issue": 24,
+  "kind": "paper",
+  "title": "Rig3R: Rig-Aware Conditioning and Discovery for 3D Reconstruction",
+  "link": "https://arxiv.org/abs/2506.02265",
+  "code": "",
+  "notes": "How does it behave with a single front camera and no metadata? Is the predicted translation metric or normalised? Which driving datasets and splits are used for training, and how accurate is the recovered focal length? No code link found in the paper; please check for a release.",
+  "priority": "normal",
+  "opened": "2026-12-30T11:36:28Z"
  }
 ]
