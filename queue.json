@@ -134,6 +134,16 @@
   "opened": "2026-12-30T07:36:41Z"
  },
  {
+  "issue": 15,
+  "kind": "paper",
+  "title": "Marginalized Bundle Adjustment: Multi-View Camera Pose from Monocular Depth Estimates",
+  "link": "https://arxiv.org/abs/2602.18906",
+  "code": "https://github.com/ShngJZ/Marginalized-Bundle-Adjustment",
+  "notes": "Could the robust objective run on a short driving window (5-10 frames), keep metric scale, and also solve for focal length?",
+  "priority": "normal",
+  "opened": "2026-12-30T07:36:42Z"
+ },
+ {
   "issue": 16,
   "kind": "paper",
   "title": "MapAnything: Universal Feed-Forward Metric 3D Reconstruction",
