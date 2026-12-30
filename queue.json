@@ -342,5 +342,15 @@
   "notes": "How does two-frame flow plus semantic features transfer from synthetic data to driving, and are true intrinsics needed?",
   "priority": "normal",
   "opened": "2026-12-30T11:38:03Z"
+ },
+ {
+  "issue": 44,
+  "kind": "paper",
+  "title": "Practical Auto-Calibration for Spatial Scene-Understanding from Crowdsourced Dashcamera Videos",
+  "link": "https://arxiv.org/abs/2012.08375",
+  "code": "",
+  "notes": "How accurate is focal length recovered from turning segments of dashcam video, and what happens with few or no turns?",
+  "priority": "normal",
+  "opened": "2026-12-30T11:38:07Z"
  }
 ]
