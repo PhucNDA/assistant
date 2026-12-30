@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 470" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#17212b" role="img" aria-label="RePoseD in PoseLib: matches and two depth values per match go into RANSAC with a 3-point solver, Sampson scoring and joint refinement; the output is rotation, translation in units of depth map 1, depth scale and focal length.">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#46586a"/></marker></defs>
+<rect width="1240" height="470" fill="#ffffff"/>
+<g fill="#eef2f6" stroke="#9fb0c0">
+<rect x="20" y="70" width="190" height="76" rx="8"/><rect x="20" y="186" width="190" height="76" rx="8"/>
+</g>
+<g font-weight="bold"><text x="34" y="96">Matcher (any)</text><text x="34" y="212">Depth network (any)</text></g>
+<text x="34" y="118">pixels x1, x2: M x 2</text><text x="34" y="136" fill="#5b6b7a" font-size="12">not part of the method</text>
+<text x="34" y="234">depths d1, d2: M each</text><text x="34" y="252" fill="#5b6b7a" font-size="12">not part of the method</text>
+<rect x="250" y="34" width="730" height="250" rx="12" fill="none" stroke="#2f6f9f" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="268" y="58" fill="#2f6f9f" font-weight="bold">RANSAC, 1,000 rounds or more (PoseLib master)</text>
+<g stroke="#2f6f9f" fill="#e3eff8"><rect x="270" y="80" width="210" height="184" rx="8"/><rect x="516" y="80" width="190" height="184" rx="8"/><rect x="742" y="80" width="220" height="184" rx="8"/></g>
+<g font-weight="bold"><text x="284" y="106">1. Solve from 3 matches</text><text x="530" y="106">2. Score on all matches</text><text x="756" y="106">3. Refine on all matches</text></g>
+<text x="284" y="132">K known: P3P</text><text x="284" y="154">K known, shift on:</text><text x="284" y="172">RePoseD, up to 4 answers</text><text x="284" y="196">Shared focal:</text><text x="284" y="214">RePoseD, up to 4 answers</text><text x="284" y="238">Two focals:</text><text x="284" y="256">RePoseD, 1 answer</text>
+<text x="530" y="132">Sampson error, in px:</text><text x="530" y="152">distance to the</text><text x="530" y="170">epipolar line</text><text x="530" y="204" fill="#a4442b">Blind to depth, and to</text><text x="530" y="222" fill="#a4442b">the length of t</text>
+<text x="756" y="132">Sampson error</text><text x="756" y="152">+ reprojection 1 to 2</text><text x="756" y="172">+ reprojection 2 to 1</text><text x="756" y="206" fill="#1f7a4d">Uses depth, so it fits</text><text x="756" y="224" fill="#1f7a4d">s and the length of t</text>
+<rect x="1020" y="80" width="200" height="184" rx="8" fill="#e6f4ec" stroke="#1f7a4d"/>
+<text x="1034" y="106" font-weight="bold">Output</text><text x="1034" y="132">R: 3 x 3 rotation</text><text x="1034" y="154">t: 3 numbers, in units</text><text x="1034" y="172">of depth map 1</text><text x="1034" y="196">s: map 2 against map 1</text><text x="1034" y="218">f: 1 or 2, if unknown</text><text x="1034" y="240">shifts, if asked for</text>
+<g stroke="#46586a" stroke-width="1.6" fill="none" marker-end="url(#a)"><path d="M210 108H268"/><path d="M210 224H268"/><path d="M480 172H514"/><path d="M706 172H740"/><path d="M962 172H1018"/></g>
+<rect x="250" y="316" width="970" height="130" rx="8" fill="#fbf3e6" stroke="#c08a2e"/>
+<text x="268" y="342" font-weight="bold">The paper's tables come from a different optimiser (the authors' ICCV fork)</text>
+<text x="268" y="368">S: score and refine with Sampson error only. The length of t stays close to that of one 3-point sample.</text>
+<text x="268" y="392">R: score and refine with one-way reprojection error.</text>
+<text x="268" y="416">H: the same solvers inside MADPose's hybrid RANSAC, with both errors.</text>
+<text x="268" y="438" font-size="12" fill="#5b6b7a">Shift with an unknown focal length (4-point solvers) exists only in this fork.</text>
+</svg>
