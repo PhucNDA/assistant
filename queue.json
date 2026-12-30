@@ -354,6 +354,16 @@
   "opened": "2026-12-30T11:38:07Z"
  },
  {
+  "issue": 46,
+  "kind": "paper",
+  "title": "Joint Global Camera Calibration and Gravity Refinement from Learned Priors",
+  "link": "https://arxiv.org/abs/2612.33626",
+  "code": "https://github.com/DaniilSinitsyn/gravity_averaging",
+  "notes": "Does averaging gravity over a video improve focal length on forward driving, or make it worse?",
+  "priority": "normal",
+  "opened": "2026-12-30T11:38:09Z"
+ },
+ {
   "issue": 47,
   "kind": "paper",
   "title": "VGGT-µ: Lightweight Relative Pose Regression at Scale",
