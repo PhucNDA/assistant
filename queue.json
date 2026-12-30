@@ -222,5 +222,15 @@
   "notes": "How does it behave with a single front camera and no metadata? Is the predicted translation metric or normalised? Which driving datasets and splits are used for training, and how accurate is the recovered focal length? No code link found in the paper; please check for a release.",
   "priority": "normal",
   "opened": "2026-12-30T11:36:28Z"
+ },
+ {
+  "issue": 25,
+  "kind": "paper",
+  "title": "LA-Pose: Latent Action Pretraining Meets Pose Estimation",
+  "link": "https://arxiv.org/abs/2604.27448",
+  "code": "",
+  "notes": "How much does latent-action pretraining add over a strong pretrained video encoder with the same labelled data? Why does freezing the backbone transfer better than fine-tuning? Do the features help 3D perception tasks, or only pose? Project page: https://la-pose.github.io (no code link found there; please check for a release).",
+  "priority": "normal",
+  "opened": "2026-12-30T11:36:29Z"
  }
 ]
