@@ -444,6 +444,16 @@
   "opened": "2026-12-30T11:38:10Z"
  },
  {
+  "issue": 49,
+  "kind": "paper",
+  "title": "Deep Patch Visual Odometry",
+  "link": "https://arxiv.org/abs/2208.04726",
+  "code": "https://github.com/princeton-vl/DPVO",
+  "notes": "For driving: how is scale handled in training, how does it behave at highway speed, and what is the training cost?",
+  "priority": "normal",
+  "opened": "2026-12-30T11:38:12Z"
+ },
+ {
   "issue": 50,
   "kind": "paper",
   "title": "TRIG: Trajectory-Rig Decoupled Metric Geometry Learning",
