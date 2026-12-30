@@ -192,5 +192,15 @@
   "notes": "How are pose-graph edges weighted, and how much do loop closure and multiple relative poses help on driving sequences?",
   "priority": "normal",
   "opened": "2026-12-30T07:36:49Z"
+ },
+ {
+  "issue": 22,
+  "kind": "paper",
+  "title": "AnyCalib: On-Manifold Learning for Model-Agnostic Single-View Camera Calibration",
+  "link": "https://arxiv.org/abs/2503.12701",
+  "code": "https://github.com/javrtg/AnyCalib",
+  "notes": "How accurate is the focal length on driving images, and does averaging over a video help?",
+  "priority": "normal",
+  "opened": "2026-12-30T07:36:50Z"
  }
 ]
