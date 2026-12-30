@@ -52,5 +52,15 @@
   "notes": "",
   "priority": "normal",
   "opened": "2026-12-29T02:26:05Z"
+ },
+ {
+  "issue": 7,
+  "kind": "paper",
+  "title": "MetricTrail: Revisiting the Power of Metric Depth and Local Optimization for Long-Sequence Streaming 3D Reconstruction",
+  "link": "https://research.nvidia.com/labs/sil/projects/metrictrail/assets/MetricTrail.pdf",
+  "code": "https://github.com/nv-tlabs/vipe",
+  "notes": "For monocular driving VO: how is one shared focal length estimated per video, how is a bad estimate detected without ground truth, and how does metric depth enter bundle adjustment? Is the output truly metric without alignment?",
+  "priority": "normal",
+  "opened": "2026-12-30T07:36:34Z"
  }
 ]
