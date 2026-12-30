@@ -354,6 +354,16 @@
   "opened": "2026-12-30T11:38:03Z"
  },
  {
+  "issue": 42,
+  "kind": "paper",
+  "title": "SCE-SLAM: Scale-Consistent Monocular SLAM via Scene Coordinate Embeddings",
+  "link": "https://arxiv.org/abs/2601.09665",
+  "code": "",
+  "notes": "How is scale kept consistent over long driving sequences, and what alignment is used for scoring? No code link found.",
+  "priority": "normal",
+  "opened": "2026-12-30T11:38:05Z"
+ },
+ {
   "issue": 44,
   "kind": "paper",
   "title": "Practical Auto-Calibration for Spatial Scene-Understanding from Crowdsourced Dashcamera Videos",
