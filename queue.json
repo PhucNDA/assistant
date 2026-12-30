@@ -132,5 +132,15 @@
   "notes": "For front-camera video with or without known intrinsics: how accurate are metric scale, pose and recovered focal length? Which driving datasets are in the training data of each checkpoint?",
   "priority": "normal",
   "opened": "2026-12-30T07:36:43Z"
+ },
+ {
+  "issue": 17,
+  "kind": "paper",
+  "title": "DVGT: Driving Visual Geometry Transformer",
+  "link": "https://arxiv.org/abs/2512.16919",
+  "code": "https://github.com/wzzheng/DVGT",
+  "notes": "Is ego pose metric without calibration input, does it work with one front camera, and which driving datasets and splits were used for training?",
+  "priority": "normal",
+  "opened": "2026-12-30T07:36:44Z"
  }
 ]
