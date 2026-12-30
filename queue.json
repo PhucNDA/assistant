@@ -292,5 +292,15 @@
   "notes": "How reliable is choosing among focal length candidates on driving video, and how much does weighting by rotation help?",
   "priority": "normal",
   "opened": "2026-12-30T11:37:54Z"
+ },
+ {
+  "issue": 35,
+  "kind": "paper",
+  "title": "UniMetric: Universal Metric Scale Recovery for Visual Geometry Foundation Models",
+  "link": "https://arxiv.org/abs/2610.16945",
+  "code": "https://github.com/yanglei18/UniMetric",
+  "notes": "How accurate is metric scale from object heights on driving video, and which settings are chosen per dataset?",
+  "priority": "normal",
+  "opened": "2026-12-30T11:37:58Z"
  }
 ]
