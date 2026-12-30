@@ -312,5 +312,15 @@
   "notes": "How accurate is metric scale from object heights on driving video, and which settings are chosen per dataset?",
   "priority": "normal",
   "opened": "2026-12-30T11:37:58Z"
+ },
+ {
+  "issue": 40,
+  "kind": "paper",
+  "title": "MVOFormer: Flow-Semantic Transformer for Robust Monocular Visual Odometry",
+  "link": "https://arxiv.org/abs/2606.16474",
+  "code": "https://github.com/Sun-Shun/MVOFormer",
+  "notes": "How does two-frame flow plus semantic features transfer from synthetic data to driving, and are true intrinsics needed?",
+  "priority": "normal",
+  "opened": "2026-12-30T11:38:03Z"
  }
 ]
