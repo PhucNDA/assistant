@@ -102,5 +102,15 @@
   "notes": "For fast driving: accuracy on large motion, whether covisibility and uncertainty can weight a pose solver, resolution limits, and license of code and weights.",
   "priority": "normal",
   "opened": "2026-12-30T07:36:40Z"
+ },
+ {
+  "issue": 16,
+  "kind": "paper",
+  "title": "MapAnything: Universal Feed-Forward Metric 3D Reconstruction",
+  "link": "https://arxiv.org/abs/2509.13414",
+  "code": "https://github.com/facebookresearch/map-anything",
+  "notes": "For front-camera video with or without known intrinsics: how accurate are metric scale, pose and recovered focal length? Which driving datasets are in the training data of each checkpoint?",
+  "priority": "normal",
+  "opened": "2026-12-30T07:36:43Z"
  }
 ]
