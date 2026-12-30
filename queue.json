@@ -74,6 +74,16 @@
   "opened": "2026-12-30T07:36:35Z"
  },
  {
+  "issue": 9,
+  "kind": "paper",
+  "title": "FFVO: A Feedforward Pose Decoder for Long-Horizon Visual Odometry",
+  "link": "https://arxiv.org/abs/2609.13733",
+  "code": "",
+  "notes": "For monocular driving VO: how does local-window attention cut frame-to-frame error, and what happens at highway speed? No code link found in the paper; please check for a release.",
+  "priority": "normal",
+  "opened": "2026-12-30T07:36:36Z"
+ },
+ {
   "issue": 10,
   "kind": "paper",
   "title": "RePoseD: Efficient Relative Pose Estimation With Known Depth Information",
