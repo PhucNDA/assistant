@@ -264,6 +264,16 @@
   "opened": "2026-12-30T11:37:49Z"
  },
  {
+  "issue": 29,
+  "kind": "paper",
+  "title": "CRISP-SLAM: Calibration-Free Rotation-Consistent Feed-Forward-Guided Monocular SLAM for Kilometer-Scale Driving",
+  "link": "https://arxiv.org/abs/2612.44390",
+  "code": "",
+  "notes": "How does it decide when focal length is observable, and what happens on straight roads and at highway speed? No code link found.",
+  "priority": "normal",
+  "opened": "2026-12-30T11:37:52Z"
+ },
+ {
   "issue": 30,
   "kind": "paper",
   "title": "Xtream: An Explicit Metric State for Large-Scale Streaming Reconstruction",
