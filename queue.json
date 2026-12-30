@@ -244,6 +244,16 @@
   "opened": "2026-12-30T11:36:29Z"
  },
  {
+  "issue": 26,
+  "kind": "paper",
+  "title": "FAR: Flexible, Accurate and Robust 6DoF Relative Camera Pose Estimation",
+  "link": "https://arxiv.org/abs/2403.03221",
+  "code": "https://github.com/crockwell/far",
+  "notes": "How is the learned pose combined with the RANSAC solver pose, how does the weighting change with training data size, and would it suit metric two-frame driving pose?",
+  "priority": "normal",
+  "opened": "2026-12-30T11:37:48Z"
+ },
+ {
   "issue": 27,
   "kind": "paper",
   "title": "RoMeO: Robust Metric Visual Odometry",
