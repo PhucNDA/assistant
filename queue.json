@@ -264,6 +264,16 @@
   "opened": "2026-12-30T11:37:49Z"
  },
  {
+  "issue": 28,
+  "kind": "paper",
+  "title": "Scalix: Uncertainty-Aware Scale-Consistent Monocular SLAM",
+  "link": "https://arxiv.org/abs/2608.17553",
+  "code": "",
+  "notes": "How well does one scale unknown per frame keep trajectories metric without scale alignment? Are true intrinsics used? No code link found.",
+  "priority": "normal",
+  "opened": "2026-12-30T11:37:51Z"
+ },
+ {
   "issue": 29,
   "kind": "paper",
   "title": "CRISP-SLAM: Calibration-Free Rotation-Consistent Feed-Forward-Guided Monocular SLAM for Kilometer-Scale Driving",
