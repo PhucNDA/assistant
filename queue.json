@@ -154,6 +154,16 @@
   "opened": "2026-12-30T07:36:44Z"
  },
  {
+  "issue": 18,
+  "kind": "paper",
+  "title": "DVGT-2: Vision-Geometry-Action Model for Autonomous Driving at Scale",
+  "link": "https://arxiv.org/abs/2604.00813",
+  "code": "https://github.com/wzzheng/DVGT",
+  "notes": "How does streaming temporal attention change ego-pose accuracy compared with DVGT, and which weights and training code are released?",
+  "priority": "normal",
+  "opened": "2026-12-30T07:36:46Z"
+ },
+ {
   "issue": 19,
   "kind": "paper",
   "title": "ZeroVO: Visual Odometry with Minimal Assumptions",
