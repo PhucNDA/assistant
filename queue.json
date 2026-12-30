@@ -384,6 +384,16 @@
   "opened": "2026-12-30T11:38:03Z"
  },
  {
+  "issue": 41,
+  "kind": "paper",
+  "title": "LongStream: Long-Sequence Streaming Autoregressive Visual Geometry",
+  "link": "https://arxiv.org/abs/2602.13172",
+  "code": "https://github.com/3DAgentWorld/LongStream",
+  "notes": "How is one global metric scale kept over long drives, and which driving datasets are in training?",
+  "priority": "normal",
+  "opened": "2026-12-30T11:38:04Z"
+ },
+ {
   "issue": 42,
   "kind": "paper",
   "title": "SCE-SLAM: Scale-Consistent Monocular SLAM via Scene Coordinate Embeddings",
