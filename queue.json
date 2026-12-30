@@ -84,6 +84,16 @@
   "opened": "2026-12-30T07:36:38Z"
  },
  {
+  "issue": 12,
+  "kind": "paper",
+  "title": "MegaFlow: Zero-Shot Large Displacement Optical Flow",
+  "link": "https://arxiv.org/abs/2603.25739",
+  "code": "https://github.com/cvg/megaflow",
+  "notes": "For fast driving: accuracy split by motion size, resolution limits, speed, training data, and whether it outputs a confidence usable by a pose solver.",
+  "priority": "normal",
+  "opened": "2026-12-30T07:36:39Z"
+ },
+ {
   "issue": 13,
   "kind": "paper",
   "title": "UFM: A Simple Path towards Unified Dense Correspondence with Flow",
