@@ -334,6 +334,16 @@
   "opened": "2026-12-30T11:37:58Z"
  },
  {
+  "issue": 37,
+  "kind": "paper",
+  "title": "Towards Intrinsic-Aware Monocular 3D Object Detection",
+  "link": "https://arxiv.org/abs/2603.27059",
+  "code": "https://github.com/alanzhangcs/MonoIA",
+  "notes": "Does the intrinsic-aware embedding handle focal lengths not in its list, and could it transfer from detection to camera motion?",
+  "priority": "normal",
+  "opened": "2026-12-30T11:38:00Z"
+ },
+ {
   "issue": 38,
   "kind": "paper",
   "title": "AdaVGGT: Self-Supervised Test-Time Adaptation of VGGT",
