@@ -9,7 +9,7 @@
 </head>
 <body>
 <header class="top"><a class="home" href="../../">Paper bank</a><a class="button" href="https://github.com/PhucNDA/assistant/issues/new?template=paper-request.yml&amp;labels=paper-request&amp;title=%5BPaper%5D%20">Submit a paper</a></header>
-<div class="paper"><nav aria-label="Sections"><ol><li><a href="#README">Overview</a></li><li><a href="#motivation">Motivation</a></li><li><a href="#architecture">Architecture</a></li><li><a href="#datasets">Datasets</a></li><li><a href="#tasks_benchmarks">Tasks and benchmarks</a></li><li><a href="#numbers">Numbers</a></li><li><a href="#eval">Evaluation</a></li><li><a href="#code_map">Code map</a></li><li><a href="#notes">Notes</a></li></ol></nav><main><div class="meta"><span class="status done">done</span><a href="../../?category=vo">Visual Odometry / SLAM</a><span>CVPR, Jun 2026 · arXiv 2026-02-22</span></div><h1>OpenVO: Open-World Visual Odometry with Temporal Dynamics Awareness</h1><p class="authors">Phuc Nguyen, Anh N. Nhu, Ming C. Lin</p><p class="lead">Two-frame metric visual odometry for uncalibrated dashcams that tells the network the time gap between frames.</p><p class="links"><a href="https://arxiv.org/abs/2602.19035">Paper</a><a href="https://github.com/PhucNDA/OpenVO">Code</a><a href="https://openvo.github.io/">Project page</a></p><section id="README"><h2>Overview</h2>
+<div class="paper"><nav aria-label="Sections"><ol><li><a href="#README">Overview</a></li><li><a href="#examples">Examples</a></li><li><a href="#motivation">Motivation</a></li><li><a href="#architecture">Architecture</a></li><li><a href="#datasets">Datasets</a></li><li><a href="#tasks_benchmarks">Tasks and benchmarks</a></li><li><a href="#numbers">Numbers</a></li><li><a href="#eval">Evaluation</a></li><li><a href="#code_map">Code map</a></li><li><a href="#notes">Notes</a></li></ol></nav><main><div class="meta"><span class="status done">done</span><a href="../../?category=vo">Visual Odometry / SLAM</a><span>CVPR, Jun 2026 · arXiv 2026-02-22</span></div><h1>OpenVO: Open-World Visual Odometry with Temporal Dynamics Awareness</h1><p class="authors">Phuc Nguyen, Anh N. Nhu, Ming C. Lin</p><p class="lead">Two-frame metric visual odometry for uncalibrated dashcams that tells the network the time gap between frames.</p><p class="links"><a href="https://arxiv.org/abs/2602.19035">Paper</a><a href="https://github.com/PhucNDA/OpenVO">Code</a><a href="https://openvo.github.io/">Project page</a></p><section id="README"><h2>Overview</h2>
 <p><strong>OpenVO: Open-World Visual Odometry with Temporal Dynamics Awareness.</strong> Phuc Nguyen, Anh N. Nhu, Ming C. Lin. CVPR 2026.</p>
 <ul><li><strong>What it does:</strong> estimates real-scale camera motion from a single dashcam video, without known calibration and at varying frame rates.</li><li><strong>Input:</strong> two RGB frames, their estimated metric depth, estimated intrinsics, and the frame rate.</li><li><strong>Output:</strong> relative pose between the frames (translation in metres, rotation matrix). Chaining the poses gives the trajectory.</li><li><strong>Key idea:</strong> embed the time gap dt = 1/f and use it to scale and shift the optical-flow features, then train on several frame rates.</li></ul>
 <h3>Headline numbers</h3>
@@ -18,6 +18,23 @@
 <p>A fresh run of the released checkpoint on KITTI 04 matched the shipped trajectory to within 6.4 mm (ATE 14.75 m for both).</p>
 <h3>Know before using</h3>
 <ol><li>The default <code>eval.py</code> scores 10 Hz Argoverse 2 predictions against 20 Hz ground truth, which inflates the error. See <a href="#eval">Evaluation</a>.</li><li>The paper&#x27;s Argoverse 2 result cannot be reproduced from the shipped trajectories, even with matched rates. See <a href="#numbers">Numbers</a>.</li><li>Rotation-augmented training samples get the wrong dt. See <a href="#notes">Notes</a>.</li></ol></section>
+<section id="examples"><h2>Examples</h2>
+<p>Our own runs of the released weights on four KITTI driving clips at 10 frames per second. None of these pictures is from the authors. The focal length and the depth maps are estimates that the authors publish for KITTI; OpenVO never gets the true calibration. All paths start from the same first frame, with no scaling or fitting. The network was trained on nuScenes, not on KITTI.</p>
+<h3>Video in, camera path and speed out</h3>
+<figure><video src="openvo_video.mp4" poster="openvo_video.jpg" controls muted loop playsinline preload="none" aria-label="Video: input frames, estimated depth, speed and the camera path growing over time"></video></figure>
+<p>KITTI 07, a street with one right turn. OpenVO works on pairs of frames and chains the motions. It follows the slowing down and speeding up well, but is about 7% too fast.</p>
+<h3>What it needs for each frame</h3>
+<figure><img src="input_image_depth.webp" alt="Input frames and the depth maps given to OpenVO for three clips"></figure>
+<p>Besides the image, OpenVO needs a depth map and a focal length, both guessed by other networks. It only sees the bright part. The guessed focal length is 9 to 12% too long in these clips.</p>
+<h3>Camera path against the truth</h3>
+<figure><img src="camera_paths.webp" alt="Camera paths from above for three clips"></figure>
+<p>The shape is right and the length is 3 to 7% too long. The turns come out a little too small (71 instead of 77 degrees on KITTI 07), and on the straight road OpenVO drifts 25 m to the side over 394 m.</p>
+<h3>Speed per frame</h3>
+<figure><img src="speed_per_frame.webp" alt="True and predicted speed for three clips"></figure>
+<p>OpenVO follows real changes in speed between 10 and 47 km/h. It jitters by a few km/h from frame to frame. On the highway it reads about 91 km/h instead of 96.</p>
+<h3>The hardest clip: the highway</h3>
+<figure><img src="highway.webp" alt="Highway frames, camera path and distance to the true position"></figure>
+<p>KITTI 01, 529 m. OpenVO does not break down here, but the path is 5% too short and the error keeps growing, to 29 m at the end. On average it is 16.5 m off; driving straight ahead at the true speed would be 11.5 m off.</p></section>
 <section id="motivation"><h2>Motivation</h2>
 <h3>Problem</h3>
 <p>Dashcam videos capture rare events such as crashes, which are useful for simulation and for building driving datasets. Recovering the car&#x27;s path from them is hard: there is one camera, its calibration is unknown, and frame rates differ between videos.</p>
@@ -142,7 +159,10 @@ python eval.py</code></pre>
 <h3>Open questions</h3>
 <ol><li>Which files and settings gave the paper&#x27;s Argoverse 2 ATE of 2.39?</li><li>Why are 268 Argoverse 2 logs and 138 nuScenes scenes missing from the shipped results?</li><li>Does fixing the dt label change robustness across frame rates?</li><li>How much does the time conditioning contribute beyond multi-rate training? Table 3 says a lot (KITTI ATE 152.42 without, 93.23 with), but on KITTI 04 a wrong dt changed little.</li><li>Would a plain MLP translation head, as the paper describes, do as well as the LSTM?</li></ol>
 <h3>Limits of this analysis</h3>
-<ul><li>The model was run on KITTI 04 only: 271 frames, almost straight.</li><li>Depth and intrinsics came precomputed; WildCamera and Metric3Dv2 were not run.</li><li>No training was done. Paper baselines were not rerun.</li><li><code>pytorch3d</code> was stubbed, which does not touch the inference path.</li></ul></section>
+<ul><li>For the study, the model was run on KITTI 04 only: 271 frames, almost straight. For the examples on this page it was later run on clips of 04, 07, 09 and 01 too. That is still far from the full benchmark.</li><li>Depth and intrinsics came precomputed; WildCamera and Metric3Dv2 were not run.</li><li>No training was done. Paper baselines were not rerun.</li><li><code>pytorch3d</code> was stubbed, which does not touch the inference path.</li></ul></section>
+<section id="credits"><h2>Dataset credits</h2>
+<p>The example pictures and videos on this page contain frames or data from the datasets below. They are shown for non-commercial research and were changed by us: resized, cropped, overlaid or processed by the method. Each dataset&#x27;s licence covers those pictures and videos, which are shared under the same terms. It does not cover the rest of the site.</p>
+<ul><li><a href="https://www.cvlibs.net/datasets/kitti/">KITTI</a> by Geiger, Lenz, Stiller and Urtasun, <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/">CC BY-NC-SA 3.0</a>.</li></ul></section>
 </main></div>
 </body>
 </html>
