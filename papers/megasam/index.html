@@ -39,9 +39,7 @@
 <h3>Where it fails: the highway</h3>
 <figure><img src="failure_highway.webp" alt="Highway frames, distance driven and distance per frame"></figure>
 <p>KITTI 01. The car drives 528 m. MegaSaM puts it only 47 m ahead as released, and 36 m with the true K. Its speed jumps up and down while the real speed is constant.</p>
-<h3>Credits</h3>
-<p>Metres in these pictures include a scale factor that MegaSaM applies but doesn&#x27;t save; we undid it by hand.</p>
-<p>Video frames and true camera poses: <a href="https://www.cvlibs.net/datasets/kitti/">KITTI</a> by Geiger, Lenz, Stiller and Urtasun, <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/">CC BY-NC-SA 3.0</a>. We added the overlays and plots. The pictures and the video in this section are shared under the same licence, for non-commercial use only.</p></section>
+<p>Metres in these pictures include a scale factor that MegaSaM applies but doesn&#x27;t save; we undid it by hand.</p></section>
 <section id="motivation"><h2>Motivation</h2>
 <h3>Problem</h3>
 <p>Recover camera poses, focal length and dense depth from an ordinary video. Such videos often have little parallax, moving objects and an unknown field of view. Classical structure from motion wants the opposite: a static scene and a camera that moves a lot.</p>
@@ -226,6 +224,9 @@ D_align  = alpha * D_relative + beta                            one (alpha, beta
 <ol><li><strong>The focal rule is never tested in the paper,</strong> and as coded it did nothing on our clips.</li><li><strong>DROID-SLAM is missing from the main tables,</strong> though its Sintel ATE (0.030) beats every listed baseline.</li><li><strong>UniDepth is not scored alone,</strong> neither for focal length nor for depth.</li><li><strong>Two ablation RTE values don&#x27;t fit their ATE.</strong> See <a href="#numbers">numbers</a>.</li><li><strong>In-the-wild truth comes from COLMAP,</strong> itself an estimate.</li></ol>
 <h3>Limits of this analysis</h3>
 <ul><li><strong>Four KITTI clips and three Sintel scenes.</strong> Rates and causes may differ on other cameras and cities.</li><li>KITTI images are wider than UniDepth expects. A normal 16 to 9 dashcam may give a better start.</li><li><strong>KITTI is not in UniDepth&#x27;s training list</strong> in its paper, but the training list of the pinned V2 weights is not documented.</li><li><strong>Not run:</strong> video depth, the full Sintel and DyCheck tables, the DAVIS demo.</li><li><strong>Not tested:</strong> a corrected switch inside the pipeline, a lower keyframe threshold on the highway, distorted lenses, more solver steps on the long clips.</li><li>We checked pose direction (error 0.03 to 0.11 degrees per step as used, 0.18 to 1.26 if inverted), focal length after resizing (start equals end when optimisation is off) and step scale with a second script.</li></ul></section>
+<section id="credits"><h2>Dataset credits</h2>
+<p>The example pictures and videos on this page contain frames or data from the datasets below. They are shown for non-commercial research and were changed by us: resized, cropped, overlaid or processed by the method. Each dataset&#x27;s licence covers those pictures and videos, which are shared under the same terms. It does not cover the rest of the site.</p>
+<ul><li><a href="https://www.cvlibs.net/datasets/kitti/">KITTI</a> by Geiger, Lenz, Stiller and Urtasun, <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/">CC BY-NC-SA 3.0</a>.</li></ul></section>
 </main></div>
 </body>
 </html>
