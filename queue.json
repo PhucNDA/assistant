@@ -512,5 +512,15 @@
   "notes": "How is scale drift corrected from loop candidates, and what happens on highway drives without loops? Project page: https://cjchoe-kr.github.io/SCALE",
   "priority": "normal",
   "opened": "2026-12-30T11:38:16Z"
+ },
+ {
+  "issue": 53,
+  "kind": "paper",
+  "title": "CoIn3D: Revisiting Configuration-Invariant Multi-Camera 3D Object Detection",
+  "link": "https://arxiv.org/abs/2603.05042",
+  "code": "https://github.com/kwong292521/CoIn3D",
+  "notes": "What do the focal map, ground depth and gradient maps and Plücker raymap each add, in the ablations and in the code? How does the camera augmentation work, and what data preparation does it need? Which Waymo cameras and splits are used, how is NDS* defined, and how are class and box differences between datasets handled? Are fewer cameras, a single front camera or other image resolutions tested? What is released, and what does the nuScenes to Waymo evaluation cost to run? Does the code match the paper?",
+  "priority": "high",
+  "opened": "2027-01-01T05:35:55Z"
  }
 ]
