@@ -42,6 +42,8 @@ th{color:var(--soft);font-weight:600}
 td code{overflow-wrap:normal}
 figure{margin:1em 0;overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:#fff}
 figure img{display:block;width:100%;min-width:900px}
+figure video{display:block;width:100%;height:auto}
+#examples figure img{min-width:0}
 @media (max-width:820px){.paper{display:block}.paper nav{position:static;margin-bottom:24px}.paper nav ol{display:flex;flex-wrap:wrap;gap:0 18px}}
 #queue-section,#no-code{margin-top:56px}
 .papers h3{font-size:1.1rem;margin:.35em 0;overflow-wrap:anywhere}
