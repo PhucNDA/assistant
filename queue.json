@@ -532,5 +532,15 @@
   "notes": "No specific question. Usual study.",
   "priority": "normal",
   "opened": "2027-01-02T04:14:04Z"
+ },
+ {
+  "issue": 55,
+  "kind": "paper",
+  "title": "FreeFlow: A Bias-free Hierarchical Transformer for Optical Flow Estimation",
+  "link": "https://arxiv.org/abs/2609.11486",
+  "code": "https://github.com/msu-video-group/freeflow",
+  "notes": "No specific question. Usual study.",
+  "priority": "normal",
+  "opened": "2027-01-02T04:14:07Z"
  }
 ]
