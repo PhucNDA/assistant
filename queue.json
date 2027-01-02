@@ -602,5 +602,15 @@
   "notes": "No specific question. Usual study. HD map group. The code is on the branch maptrv2.",
   "priority": "normal",
   "opened": "2027-01-02T11:45:31Z"
+ },
+ {
+  "issue": 65,
+  "kind": "paper",
+  "title": "DiffMap: Enhancing Map Segmentation with Map Prior Using Diffusion Model",
+  "link": "https://arxiv.org/abs/2405.02008",
+  "code": "",
+  "notes": "No specific question. Usual study. HD map group.",
+  "priority": "normal",
+  "opened": "2027-01-02T11:45:35Z"
  }
 ]
