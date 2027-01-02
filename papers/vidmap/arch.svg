@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 640" font-family="DejaVu Sans, Arial, sans-serif" font-size="14">
+<rect width="1180" height="640" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#555"/></marker></defs>
+<text x="20" y="28" font-size="15" fill="#555">Frontend, GPU. Blue = learned network</text>
+<rect x="20" y="45" width="170" height="105" rx="6" fill="#f3f3f0" stroke="#b5b5b0"/><text x="32" y="68" font-weight="bold" fill="#191919">Video</text>
+<text x="32" y="89" font-size="12.5" fill="#333">N images in order,</text>
+<text x="32" y="108" font-size="12.5" fill="#333">one camera</text>
+<text x="32" y="127" font-size="12.5" fill="#333">K known or unknown</text>
+<rect x="230" y="45" width="200" height="105" rx="6" fill="#e3eefb" stroke="#257de0"/><text x="242" y="68" font-weight="bold" fill="#191919">Keyframes</text>
+<text x="242" y="89" font-size="12.5" fill="#333">FlexGlue matches to the</text>
+<text x="242" y="108" font-size="12.5" fill="#333">last keyframe; new one</text>
+<text x="242" y="127" font-size="12.5" fill="#333">when points moved enough</text>
+<rect x="470" y="45" width="210" height="105" rx="6" fill="#e3eefb" stroke="#257de0"/><text x="482" y="68" font-weight="bold" fill="#191919">Tracks</text>
+<text x="482" y="89" font-size="12.5" fill="#333">hops 8, 6, 4, 2, 1 keyframes,</text>
+<text x="482" y="108" font-size="12.5" fill="#333">RoMa v2 refines; keeps the</text>
+<text x="482" y="127" font-size="12.5" fill="#333">hop with least uncertainty</text>
+<rect x="720" y="45" width="200" height="105" rx="6" fill="#e3eefb" stroke="#257de0"/><text x="732" y="68" font-weight="bold" fill="#191919">Loop pairs</text>
+<text x="732" y="89" font-size="12.5" fill="#333">MegaLoc: 10 similar</text>
+<text x="732" y="108" font-size="12.5" fill="#333">keyframes each, then</text>
+<text x="732" y="127" font-size="12.5" fill="#333">matching. Kept apart</text>
+<rect x="960" y="45" width="200" height="105" rx="6" fill="#e3eefb" stroke="#257de0"/><text x="972" y="68" font-weight="bold" fill="#191919">Metric depth</text>
+<text x="972" y="89" font-size="12.5" fill="#333">DA3 nested, 504 x 154,</text>
+<text x="972" y="108" font-size="12.5" fill="#333">one image at a time;</text>
+<text x="972" y="127" font-size="12.5" fill="#333">also its focal length</text>
+<path d="M190 97L228 97" stroke="#555" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+<path d="M430 97L468 97" stroke="#555" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+<path d="M680 97L718 97" stroke="#555" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+<path d="M920 97L958 97" stroke="#555" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+<text x="140" y="208" font-size="15" fill="#555">Mapping, CPU. Built on GLOMAP inside COLMAP</text>
+<rect x="20" y="222" width="205" height="135" rx="6" fill="#f3f3f0" stroke="#b5b5b0"/><text x="32" y="245" font-weight="bold" fill="#191919">Focal length</text>
+<text x="32" y="266" font-size="12.5" fill="#333">median of DA3 focals,</text>
+<text x="32" y="285" font-size="12.5" fill="#333">then view-graph</text>
+<text x="32" y="304" font-size="12.5" fill="#333">calibration. Skipped</text>
+<text x="32" y="323" font-size="12.5" fill="#333">when K is given</text>
+<path d="M225 290L250 290" stroke="#555" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+<rect x="252" y="222" width="205" height="135" rx="6" fill="#f3f3f0" stroke="#b5b5b0"/><text x="264" y="245" font-weight="bold" fill="#191919">Pair poses</text>
+<text x="264" y="266" font-size="12.5" fill="#333">five-point with depth,</text>
+<text x="264" y="285" font-size="12.5" fill="#333">rotation and travel</text>
+<text x="264" y="304" font-size="12.5" fill="#333">direction per pair</text>
+<path d="M457 290L482 290" stroke="#555" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+<rect x="484" y="222" width="205" height="135" rx="6" fill="#f3f3f0" stroke="#b5b5b0"/><text x="496" y="245" font-weight="bold" fill="#191919">Rotations</text>
+<text x="496" y="266" font-size="12.5" fill="#333">averaged over all pairs;</text>
+<text x="496" y="285" font-size="12.5" fill="#333">loop pairs get a more</text>
+<text x="496" y="304" font-size="12.5" fill="#333">forgiving loss</text>
+<path d="M689 290L714 290" stroke="#555" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+<rect x="716" y="222" width="205" height="135" rx="6" fill="#f3f3f0" stroke="#b5b5b0"/><text x="728" y="245" font-weight="bold" fill="#191919">Positions</text>
+<text x="728" y="266" font-size="12.5" fill="#333">bearings + DA3 depth;</text>
+<text x="728" y="285" font-size="12.5" fill="#333">one scale per image,</text>
+<text x="728" y="304" font-size="12.5" fill="#333">held near 1 (5%):</text>
+<text x="728" y="323" font-size="12.5" fill="#333">metres come in here</text>
+<path d="M921 290L946 290" stroke="#555" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+<rect x="948" y="222" width="205" height="135" rx="6" fill="#fdeadf" stroke="#f47230"/><text x="960" y="245" font-weight="bold" fill="#191919">Bundle adjustment</text>
+<text x="960" y="266" font-size="12.5" fill="#333">3 normal rounds: scale</text>
+<text x="960" y="285" font-size="12.5" fill="#333">held loosely near 1;</text>
+<text x="960" y="304" font-size="12.5" fill="#333">4 annealed rounds:</text>
+<text x="960" y="323" font-size="12.5" fill="#333">scales refitted, no</text>
+<text x="960" y="342" font-size="12.5" fill="#333">pull towards metres</text>
+<path d="M1060 150L1060 185L122 185L122 220" stroke="#555" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+<rect x="484" y="405" width="437" height="92" rx="6" fill="#fdeadf" stroke="#f47230"/><text x="496" y="428" font-weight="bold" fill="#191919">Smoothing term, in the code but not in the paper</text>
+<text x="496" y="449" font-size="12.5" fill="#333">punishes changes of speed between keyframes, in metres,</text>
+<text x="496" y="468" font-size="12.5" fill="#333">in both position passes and every bundle adjustment</text>
+<path d="M820 405L820 360" stroke="#555" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+<path d="M900 405L1000 360" stroke="#555" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+<rect x="20" y="535" width="437" height="85" rx="6" fill="#f3f3f0" stroke="#b5b5b0"/><text x="32" y="558" font-weight="bold" fill="#191919">Output</text>
+<text x="32" y="579" font-size="12.5" fill="#333">keyframe poses, 3D points, camera. Scale: see notes</text>
+<text x="32" y="598" font-size="12.5" fill="#333">optional: other frames placed by RoMa v2 and PnP</text>
+<path d="M1050 357L1050 577L460 577" stroke="#555" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+</svg>
