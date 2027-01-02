@@ -604,6 +604,16 @@
   "opened": "2027-01-02T11:45:31Z"
  },
  {
+  "issue": 64,
+  "kind": "paper",
+  "title": "HDMapNet: An Online HD Map Construction and Evaluation Framework",
+  "link": "https://arxiv.org/abs/2107.06307",
+  "code": "https://github.com/Tsinghua-MARS-Lab/HDMapNet",
+  "notes": "No specific question. Usual study. HD map group.",
+  "priority": "normal",
+  "opened": "2027-01-02T11:45:34Z"
+ },
+ {
   "issue": 65,
   "kind": "paper",
   "title": "DiffMap: Enhancing Map Segmentation with Map Prior Using Diffusion Model",
