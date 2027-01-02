@@ -552,5 +552,15 @@
   "notes": "No specific question. Usual study.",
   "priority": "normal",
   "opened": "2027-01-02T04:14:09Z"
+ },
+ {
+  "issue": 58,
+  "kind": "paper",
+  "title": "VectorMapNet: End-to-end Vectorized HD Map Learning",
+  "link": "https://arxiv.org/abs/2206.08920",
+  "code": "https://github.com/Mrmoore98/VectorMapNet_code",
+  "notes": "No specific question. Usual study.",
+  "priority": "normal",
+  "opened": "2027-01-02T04:14:15Z"
  }
 ]
