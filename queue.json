@@ -632,5 +632,15 @@
   "notes": "No specific question. Usual study. HD map group.",
   "priority": "normal",
   "opened": "2027-01-02T11:45:35Z"
+ },
+ {
+  "issue": 66,
+  "kind": "paper",
+  "title": "MapDiffusion: Generative Diffusion for Vectorized Online HD Map Construction and Uncertainty Estimation in Autonomous Driving",
+  "link": "https://arxiv.org/abs/2507.21423",
+  "code": "",
+  "notes": "No specific question. Usual study. HD map group.",
+  "priority": "normal",
+  "opened": "2027-01-02T11:45:36Z"
  }
 ]
