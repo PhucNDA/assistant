@@ -604,6 +604,16 @@
   "opened": "2027-01-02T11:45:31Z"
  },
  {
+  "issue": 62,
+  "kind": "paper",
+  "title": "MapGPT: A Vision-Language Model for Large-Scale High-Definition Map Generation",
+  "link": "https://openaccess.thecvf.com/content/CVPR2026F/html/Wu_MapGPT_A_Vision-Language_Model_for_Large-Scale_High-Definition_Map_Generation_CVPRF_2026_paper.html",
+  "code": "",
+  "notes": "No specific question. Usual study. HD map group. This is the HD map paper, not the navigation paper with the same name.",
+  "priority": "normal",
+  "opened": "2027-01-02T11:45:32Z"
+ },
+ {
   "issue": 63,
   "kind": "paper",
   "title": "UniMapGen: A Generative Framework for Large-Scale Map Construction from Multi-modal Data",
