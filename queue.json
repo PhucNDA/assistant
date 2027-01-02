@@ -554,6 +554,16 @@
   "opened": "2027-01-02T04:14:09Z"
  },
  {
+  "issue": 57,
+  "kind": "paper",
+  "title": "BEVFormer v2: Adapting Modern Image Backbones to Bird's-Eye-View Recognition via Perspective Supervision",
+  "link": "https://arxiv.org/abs/2211.10439",
+  "code": "https://github.com/fundamentalvision/BEVFormer",
+  "notes": "No specific question. Usual study.",
+  "priority": "normal",
+  "opened": "2027-01-02T04:14:13Z"
+ },
+ {
   "issue": 58,
   "kind": "paper",
   "title": "VectorMapNet: End-to-end Vectorized HD Map Learning",
