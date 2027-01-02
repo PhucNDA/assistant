@@ -604,6 +604,16 @@
   "opened": "2027-01-02T11:45:31Z"
  },
  {
+  "issue": 63,
+  "kind": "paper",
+  "title": "UniMapGen: A Generative Framework for Large-Scale Map Construction from Multi-modal Data",
+  "link": "https://arxiv.org/abs/2509.22262",
+  "code": "https://github.com/amap-cvlab/UniMapGen",
+  "notes": "No specific question. Usual study. HD map group.",
+  "priority": "normal",
+  "opened": "2027-01-02T11:45:33Z"
+ },
+ {
   "issue": 64,
   "kind": "paper",
   "title": "HDMapNet: An Online HD Map Construction and Evaluation Framework",
