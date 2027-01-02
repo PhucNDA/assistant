@@ -25,7 +25,7 @@
 <p><strong>There is no official code, so there are no results to show.</strong> This is our own drawing from sizes stated in the paper, with made-up lane lines. It is not output of DiffMap.</p>
 <h3>The size and the speed of the map, to scale</h3>
 <figure><img src="scale.webp" alt="Top: the map areas of 60 by 30 and 90 by 30 metres with arrows for the distance driven during one computation. Bottom: two lane lines on a fine grid and on a grid eight times coarser"></figure>
-<p>Top: one map takes about 3.1 seconds, so at 100 km/h the car drives 87 m meanwhile, almost the whole long-range map. The speed was given for the short-range camera version only. Bottom: the diffusion works on cells of 1.2 m, and a second network turns them back into thin lines. The line width of 0.75 m is the default of the HDMapNet code; the paper doesn&#x27;t state its own.</p></section>
+<p>Top: one map takes about 3.1 seconds, so at 100 km/h the car drives 87 m meanwhile, almost the whole long-range map. The speed was given for the short-range camera version only. Bottom: the diffusion works on cells of 1.2 m, and a second network turns them back into thin lines. The line width of 1.05 m is what the HDMapNet code draws by default; the paper doesn&#x27;t state its own.</p></section>
 <section id="motivation"><h2>Motivation</h2>
 <h3>The problem</h3>
 <p>Networks like HDMapNet decide for every cell of a top-view grid whether it is a lane divider, a road edge or a crosswalk. Each cell is judged mostly on its own. The result has broken dividers, bent lines and blurred crosswalks. Real maps don&#x27;t look like that: lines are long, smooth and often parallel.</p>
@@ -68,9 +68,9 @@
 <h3>What these scores miss</h3>
 <ul><li><strong>Realism.</strong> The main claim is about map shape, and no number measures it. MapPrior compares distributions, P-MapNet uses a picture similarity score.</li><li><strong>Made-up lines.</strong> No score separates lines that were seen from lines that were guessed.</li><li><strong>Flicker.</strong> Each frame starts from new noise. Nothing measures whether the map is steady over time.</li><li><strong>Confidence.</strong> The three samples could show where the model is unsure. Only their mean is used.</li><li><strong>Distance error.</strong> The paper says Chamfer distance was calculated, but shows no table of it.</li></ul>
 <h3>How strict is IoU on thin lines?</h3>
-<p>Calculated by us, for a line 0.75 m wide (default of the HDMapNet code; the paper doesn&#x27;t give its width):</p>
-<div class="table"><table><thead><tr><th>Shift sideways</th><th>IoU</th></tr></thead><tbody><tr><td>0.10 m</td><td>76%</td></tr><tr><td>0.20 m</td><td>58%</td></tr><tr><td>0.25 m</td><td>50%</td></tr><tr><td>0.50 m</td><td>20%</td></tr></tbody></table></div>
-<p>So an IoU of 54% can mean a line that is complete but 0.22 m off, or an exact line with a large part missing. The score alone doesn&#x27;t say which.</p></section>
+<p>Calculated by us, for a line 1.05 m wide (what the HDMapNet code draws by default, <strong>measured</strong>; the paper doesn&#x27;t give its width):</p>
+<div class="table"><table><thead><tr><th>Shift sideways</th><th>IoU</th></tr></thead><tbody><tr><td>0.10 m</td><td>83%</td></tr><tr><td>0.20 m</td><td>68%</td></tr><tr><td>0.25 m</td><td>62%</td></tr><tr><td>0.50 m</td><td>35%</td></tr></tbody></table></div>
+<p>So an IoU of 54% can mean a line that is complete but 0.31 m off, or an exact line with a large part missing. The score alone doesn&#x27;t say which.</p></section>
 <section id="numbers"><h2>Numbers</h2>
 <p>All values in %, <strong>read</strong> from arXiv version 2 and rechecked by script. Gains are <strong>calculated</strong>. * means trained again by the authors. Nothing was measured by us.</p>
 <h3>Short range, 60 x 30 m</h3>
