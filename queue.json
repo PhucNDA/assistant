@@ -572,5 +572,15 @@
   "notes": "No specific question. Usual study.",
   "priority": "normal",
   "opened": "2027-01-02T04:14:19Z"
+ },
+ {
+  "issue": 60,
+  "kind": "paper",
+  "title": "ScenarioControl: Vision-Language Controllable Vectorized Latent Scenario Generation",
+  "link": "https://arxiv.org/abs/2604.17147",
+  "code": "https://github.com/princeton-computational-imaging/ScenarioControl",
+  "notes": "No specific question. Usual study.",
+  "priority": "normal",
+  "opened": "2027-01-02T04:14:21Z"
  }
 ]
