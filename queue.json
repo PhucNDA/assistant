@@ -562,5 +562,15 @@
   "notes": "No specific question. Usual study.",
   "priority": "normal",
   "opened": "2027-01-02T04:14:15Z"
+ },
+ {
+  "issue": 59,
+  "kind": "paper",
+  "title": "VidMap: Exploiting Temporal Structure for Video-Based Structure-from-Motion",
+  "link": "https://arxiv.org/abs/2607.27194",
+  "code": "https://github.com/cvg/vidmap",
+  "notes": "No specific question. Usual study.",
+  "priority": "normal",
+  "opened": "2027-01-02T04:14:19Z"
  }
 ]
