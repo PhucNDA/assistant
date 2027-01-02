@@ -542,5 +542,15 @@
   "notes": "No specific question. Usual study.",
   "priority": "normal",
   "opened": "2027-01-02T04:14:07Z"
+ },
+ {
+  "issue": 56,
+  "kind": "paper",
+  "title": "BEVFormer: Learning Bird's-Eye-View Representation from Multi-Camera Images via Spatiotemporal Transformers",
+  "link": "https://arxiv.org/abs/2203.17270",
+  "code": "https://github.com/fundamentalvision/BEVFormer",
+  "notes": "No specific question. Usual study.",
+  "priority": "normal",
+  "opened": "2027-01-02T04:14:09Z"
  }
 ]
