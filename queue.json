@@ -522,5 +522,15 @@
   "notes": "What do the focal map, ground depth and gradient maps and Plücker raymap each add, in the ablations and in the code? How does the camera augmentation work, and what data preparation does it need? Which Waymo cameras and splits are used, how is NDS* defined, and how are class and box differences between datasets handled? Are fewer cameras, a single front camera or other image resolutions tested? What is released, and what does the nuScenes to Waymo evaluation cost to run? Does the code match the paper?",
   "priority": "high",
   "opened": "2027-01-01T05:35:55Z"
+ },
+ {
+  "issue": 54,
+  "kind": "paper",
+  "title": "LoopMap: Structure-from-Motion by Looping a Feedforward Transformer",
+  "link": "https://arxiv.org/abs/2612.10865",
+  "code": "https://github.com/facebookresearch/loopmap",
+  "notes": "No specific question. Usual study.",
+  "priority": "normal",
+  "opened": "2027-01-02T04:14:04Z"
  }
 ]
